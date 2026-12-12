@@ -1,0 +1,4 @@
+*.o
+vote_machine
+results.txt
+*.dSYM/
