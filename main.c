@@ -97,7 +97,6 @@ static void handle_voter_connection(int client_fd, election_t *el) {
     }
     line[n] = '\0';
 
-    /* Expected format from client: "VOTE <username> <pid> <choice>" */
     char uname[MAX_NAME_LEN];
     long raw_pid = 0;
     char choice_tok[32];
